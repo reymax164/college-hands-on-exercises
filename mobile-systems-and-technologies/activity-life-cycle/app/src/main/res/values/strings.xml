@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">LifeCycle</string>
+    <string name="hello_android">Hello Android!</string>
+    <string name="from_john_maxine_reyes">from: John Maxine Reyes</string>
+</resources>

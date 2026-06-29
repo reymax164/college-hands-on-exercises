@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Registration</string>
+    <string name="welcome_to_google">"Welcome to Google, "</string>
+</resources>

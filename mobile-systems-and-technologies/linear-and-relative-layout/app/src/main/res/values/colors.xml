@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="dodger_blue">#1e90ff</color>
+    <color name="darker_dodger_blue">#0a5cbb</color>
+    <color name="tomato">#ff6547</color>
+    <color name="darker_tomato">#bb2103</color>
+</resources>
